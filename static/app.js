@@ -3,7 +3,8 @@
 const clone=v=>JSON.parse(JSON.stringify(v));
 const $=s=>document.querySelector(s), root=$('#root'), dialog=$('#dialog');
 const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money=v=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(v/100);
+const moneyFormatter=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+const money=v=>moneyFormatter.format(v/100);
 const date=v=>v?new Date(v.length===10?v+'T12:00:00':v).toLocaleDateString('pt-BR'):'—';
 const localDate=()=>new Date().toLocaleDateString('sv-SE');
 const gap=i=>Math.max(0,i.needed-i.quantity+i.damaged);
