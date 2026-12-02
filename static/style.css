@@ -57,3 +57,21 @@ h1,h2,h3,.brand-word,.fallback-brand,.pagehead h1,.property-hero h1,.welcome h1,
 button,button.secondary,.quick-search,.switch,.tag,.priority-cell .tag{font-weight:500;letter-spacing:0}
 input,select,textarea{font-weight:400;line-height:1.45}
 @media(max-width:700px){.welcome h1{letter-spacing:-.035em}.sidebar .brand-word{font-size:23px}}
+
+
+/* Imovance — architectural editorial direction */
+:root{--paper:#171b18;--white:#222a24;--ink:#f2ede0;--muted:#b8c2b3;--green:#dac397;--line:#465344;--soft:#323d31;--amber:#e9bc7d}
+html body{background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.62}
+body .sidebar{background:var(--white);border-color:var(--line)}body .sidebar .brand-word{font-size:27px;letter-spacing:-.04em}body .sidebar .nav button,body .sidebar .workspace,body .sidebar .account-trigger{border-radius:17px}
+body .sidebar .nav button.active{background:var(--green)!important;color:#29271f!important}body .sidebar .nav button.active svg{color:#29271f!important}
+body .welcome{position:relative;background:var(--soft)!important;border:1px solid var(--line);border-radius:35px 35px 80px 35px;padding:clamp(25px,4vw,50px);min-height:260px;overflow:hidden;isolation:isolate}
+body .welcome h1,body .pagehead h1,body .property-hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(39px,5vw,73px);letter-spacing:-.04em;line-height:1.08;padding-bottom:.08em;color:var(--ink)}
+body .welcome .architecture{width:min(47%,420px);max-height:none;opacity:.8;transition:transform .6s}body .welcome:hover .architecture{transform:translateY(-5px)}
+body .welcome p,body .pagehead p{color:var(--muted);font-size:15px;line-height:1.7}
+body .panel,body .property,body .metric,body .stat,body .ops-metrics article,body .property-hero,body .guide-intro,body .guide-banner{background:var(--white);border-color:var(--line);border-radius:26px}
+body .metric-grid{gap:14px}body .metric{min-height:155px;padding:23px}body .metric strong,body .stat strong,body .ops-metrics article strong{font-size:clamp(24px,3.2vw,43px);font-weight:600;letter-spacing:-.04em;line-height:1.15}
+body .metric-icon,body .property-symbol{border-radius:50%;color:var(--green)}body .paneltitle h2,body .property .body h3{font-family:Georgia,serif;font-weight:400;font-size:25px;line-height:1.2}body .paneltitle{padding-block:20px}body .property .art{border-radius:24px 24px 0 0;transition:filter .3s}body .property:hover .art{filter:saturate(1)}
+body button:not(.iconbutton),body .quick-search{border-radius:16px;transition:transform .22s,background .22s,border-color .22s}body button:not(.iconbutton):not(:disabled):hover{transform:translateY(-2px)}body button.secondary{background:var(--white);color:var(--ink);border-color:var(--line)}body input,body select,body textarea{border-radius:13px;background:var(--paper);color:var(--ink);border-color:var(--line)}
+body .welcome,body .pagehead{animation:imovance-enter .8s cubic-bezier(.2,.8,.2,1) both}@keyframes imovance-enter{from{opacity:.25;translate:0 20px}to{opacity:1;translate:0 0}}@supports(animation-timeline:view()){body :is(.metric-grid,.dash-grid,.property){animation:imovance-enter linear both;animation-timeline:view();animation-range:entry 0% cover 23%}}
+@media(max-width:700px){body .welcome{min-height:0;padding:25px;border-radius:28px}body .welcome h1,body .pagehead h1{font-size:38px}body .welcome .architecture{opacity:.25}body .metric{min-height:128px;padding:15px}body .panel,body .property{border-radius:21px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
